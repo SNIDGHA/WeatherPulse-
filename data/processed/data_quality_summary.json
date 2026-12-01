@@ -1,0 +1,25 @@
+{
+  "raw_observations_total": 16089,
+  "valid_observations_clean": 16085,
+  "invalid_observations_flagged": 3,
+  "duplicate_observations_removed": 1,
+  "missing_values_in_raw": {
+    "parsed_time": 1,
+    "city_canonical": 0,
+    "rainfall": 1,
+    "temperature": 0,
+    "humidity": 0,
+    "wind_speed": 0
+  },
+  "missing_rainfall_retained_as_null": 1,
+  "anomalies_flagged_total": 1821,
+  "statistical_z_anomalies": 526,
+  "reports_total": 340,
+  "reports_by_status": {
+    "Pending": 158,
+    "Needs Review": 124,
+    "Verified": 42,
+    "Rejected": 16
+  },
+  "potential_duplicate_reports": 25
+}

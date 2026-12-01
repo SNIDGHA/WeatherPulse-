@@ -1,0 +1,4 @@
+raw_obs_id,observation_time,city,district,state,latitude,longitude,temp_max,temp_min,temperature,rainfall,humidity,wind_speed,source_id,source_name,ingested_at,aqi,aqi_category,pressure_hpa,cloud_cover_pct,city_canonical,location_id,parsed_time,validation_issue
+LEG-00004,2025-06-17,mysuru,Mysuru,Karnataka,12.2958,76.6394,29.0,20.4,24.3,-15.0,76.0,14.0,3,Legacy Station Dirty Sample CSV,2026-12-01T15:18:15.992685+00:00,,,,,Mysuru,2,2025-06-17,negative_rainfall
+LEG-00005,2025-07-08,Bombay,Mumbai Suburban,Maharashtra,19.076,72.8777,29.5,24.2,26.8,95.0,108.0,31.5,3,Legacy Station Dirty Sample CSV,2026-12-01T15:18:15.992685+00:00,,,,,Mumbai,4,2025-07-08,humidity_out_of_range
+LEG-00006,not-a-date,Madras,Chennai,Tamil Nadu,13.0827,80.2707,33.1,26.0,29.5,12.0,72.0,20.1,3,Legacy Station Dirty Sample CSV,2026-12-01T15:18:15.992685+00:00,,,,,Chennai,6,,invalid_timestamp

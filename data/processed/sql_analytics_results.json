@@ -1,0 +1,666 @@
+{
+  "top_5_rainfall_locations": [
+    {
+      "city": "Mangaluru",
+      "district": "Dakshina Kannada",
+      "state": "Karnataka",
+      "total_rainfall_mm": 7962.5,
+      "avg_daily_rainfall_mm": 10.89,
+      "peak_daily_rainfall_mm": 112.1
+    },
+    {
+      "city": "Mumbai",
+      "district": "Mumbai Suburban",
+      "state": "Maharashtra",
+      "total_rainfall_mm": 5191.5,
+      "avg_daily_rainfall_mm": 7.1,
+      "peak_daily_rainfall_mm": 136.5
+    },
+    {
+      "city": "Kolkata",
+      "district": "Kolkata",
+      "state": "West Bengal",
+      "total_rainfall_mm": 4034.1,
+      "avg_daily_rainfall_mm": 5.52,
+      "peak_daily_rainfall_mm": 80.5
+    },
+    {
+      "city": "Chennai",
+      "district": "Chennai",
+      "state": "Tamil Nadu",
+      "total_rainfall_mm": 3310.3,
+      "avg_daily_rainfall_mm": 4.53,
+      "peak_daily_rainfall_mm": 158.4
+    },
+    {
+      "city": "Bhopal",
+      "district": "Bhopal",
+      "state": "Madhya Pradesh",
+      "total_rainfall_mm": 2411.6,
+      "avg_daily_rainfall_mm": 3.3,
+      "peak_daily_rainfall_mm": 78.1
+    }
+  ],
+  "monthly_weather_trends": [
+    {
+      "year_month": "2024-01",
+      "avg_temperature_c": 19.68,
+      "max_temperature_c": 34.2,
+      "total_rainfall_mm": 259.6
+    },
+    {
+      "year_month": "2024-02",
+      "avg_temperature_c": 22.74,
+      "max_temperature_c": 37.0,
+      "total_rainfall_mm": 130.5
+    },
+    {
+      "year_month": "2024-03",
+      "avg_temperature_c": 26.17,
+      "max_temperature_c": 40.8,
+      "total_rainfall_mm": 136.1
+    },
+    {
+      "year_month": "2024-04",
+      "avg_temperature_c": 30.33,
+      "max_temperature_c": 43.9,
+      "total_rainfall_mm": 77.6
+    },
+    {
+      "year_month": "2024-05",
+      "avg_temperature_c": 31.47,
+      "max_temperature_c": 46.6,
+      "total_rainfall_mm": 1289.6
+    },
+    {
+      "year_month": "2024-06",
+      "avg_temperature_c": 29.92,
+      "max_temperature_c": 45.8,
+      "total_rainfall_mm": 2749.9
+    },
+    {
+      "year_month": "2024-07",
+      "avg_temperature_c": 27.14,
+      "max_temperature_c": 37.8,
+      "total_rainfall_mm": 5090.6
+    },
+    {
+      "year_month": "2024-08",
+      "avg_temperature_c": 26.4,
+      "max_temperature_c": 36.2,
+      "total_rainfall_mm": 4025.9
+    },
+    {
+      "year_month": "2024-09",
+      "avg_temperature_c": 26.39,
+      "max_temperature_c": 36.5,
+      "total_rainfall_mm": 2693.6
+    },
+    {
+      "year_month": "2024-10",
+      "avg_temperature_c": 26.04,
+      "max_temperature_c": 36.9,
+      "total_rainfall_mm": 1519.2
+    },
+    {
+      "year_month": "2024-11",
+      "avg_temperature_c": 24.2,
+      "max_temperature_c": 35.9,
+      "total_rainfall_mm": 607.6
+    },
+    {
+      "year_month": "2024-12",
+      "avg_temperature_c": 21.39,
+      "max_temperature_c": 35.5,
+      "total_rainfall_mm": 602.1
+    },
+    {
+      "year_month": "2025-01",
+      "avg_temperature_c": 20.88,
+      "max_temperature_c": 35.9,
+      "total_rainfall_mm": 71.1
+    },
+    {
+      "year_month": "2025-02",
+      "avg_temperature_c": 24.3,
+      "max_temperature_c": 37.5,
+      "total_rainfall_mm": 76.1
+    },
+    {
+      "year_month": "2025-03",
+      "avg_temperature_c": 27.55,
+      "max_temperature_c": 40.1,
+      "total_rainfall_mm": 151.2
+    },
+    {
+      "year_month": "2025-04",
+      "avg_temperature_c": 30.39,
+      "max_temperature_c": 44.1,
+      "total_rainfall_mm": 363.4
+    },
+    {
+      "year_month": "2025-05",
+      "avg_temperature_c": 29.88,
+      "max_temperature_c": 43.8,
+      "total_rainfall_mm": 1765.1
+    },
+    {
+      "year_month": "2025-06",
+      "avg_temperature_c": 28.7,
+      "max_temperature_c": 44.2,
+      "total_rainfall_mm": 2910.6
+    },
+    {
+      "year_month": "2025-07",
+      "avg_temperature_c": 26.9,
+      "max_temperature_c": 40.0,
+      "total_rainfall_mm": 3960.3
+    },
+    {
+      "year_month": "2025-08",
+      "avg_temperature_c": 26.52,
+      "max_temperature_c": 36.9,
+      "total_rainfall_mm": 3742.3
+    },
+    {
+      "year_month": "2025-09",
+      "avg_temperature_c": 26.8,
+      "max_temperature_c": 38.8,
+      "total_rainfall_mm": 2340.9
+    },
+    {
+      "year_month": "2025-10",
+      "avg_temperature_c": 25.96,
+      "max_temperature_c": 36.6,
+      "total_rainfall_mm": 1900.6
+    },
+    {
+      "year_month": "2025-11",
+      "avg_temperature_c": 23.3,
+      "max_temperature_c": 34.5,
+      "total_rainfall_mm": 348.1
+    },
+    {
+      "year_month": "2025-12",
+      "avg_temperature_c": 21.1,
+      "max_temperature_c": 34.1,
+      "total_rainfall_mm": 365.8
+    }
+  ],
+  "unusual_rainfall_z_score": [
+    {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "observation_time": "2024-11-30",
+      "rainfall": 158.4,
+      "rolling_30d_mean": 7.93,
+      "rainfall_z_score": 13.618
+    },
+    {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "observation_time": "2025-12-02",
+      "rainfall": 142.3,
+      "rolling_30d_mean": 10.24,
+      "rainfall_z_score": 6.364
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "observation_time": "2025-08-19",
+      "rainfall": 136.5,
+      "rolling_30d_mean": 16.43,
+      "rainfall_z_score": 5.057
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "observation_time": "2024-07-29",
+      "rainfall": 128.3,
+      "rolling_30d_mean": 11.38,
+      "rainfall_z_score": 9.885
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "observation_time": "2025-08-18",
+      "rainfall": 127.0,
+      "rolling_30d_mean": 12.4,
+      "rainfall_z_score": 10.087
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "observation_time": "2025-09-28",
+      "rainfall": 125.7,
+      "rolling_30d_mean": 11.15,
+      "rainfall_z_score": 9.311
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "observation_time": "2024-07-31",
+      "rainfall": 116.0,
+      "rolling_30d_mean": 4.45,
+      "rainfall_z_score": 23.095
+    },
+    {
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "observation_time": "2025-05-26",
+      "rainfall": 109.6,
+      "rolling_30d_mean": 17.3,
+      "rainfall_z_score": 3.56
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "observation_time": "2024-08-26",
+      "rainfall": 105.1,
+      "rolling_30d_mean": 14.19,
+      "rainfall_z_score": 3.652
+    },
+    {
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "observation_time": "2025-07-19",
+      "rainfall": 103.4,
+      "rolling_30d_mean": 28.38,
+      "rainfall_z_score": 4.269
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "observation_time": "2025-06-16",
+      "rainfall": 100.9,
+      "rolling_30d_mean": 12.05,
+      "rainfall_z_score": 5.347
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "observation_time": "2024-09-12",
+      "rainfall": 100.8,
+      "rolling_30d_mean": 9.12,
+      "rainfall_z_score": 13.185
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "observation_time": "2024-06-27",
+      "rainfall": 98.7,
+      "rolling_30d_mean": 10.46,
+      "rainfall_z_score": 7.335
+    },
+    {
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "observation_time": "2025-07-16",
+      "rainfall": 97.3,
+      "rolling_30d_mean": 27.93,
+      "rainfall_z_score": 5.145
+    },
+    {
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "observation_time": "2024-06-22",
+      "rainfall": 92.3,
+      "rolling_30d_mean": 17.62,
+      "rainfall_z_score": 6.527
+    }
+  ],
+  "reports_by_event_and_status": [
+    {
+      "event_type": "Flood",
+      "verification_status": "Needs Review",
+      "report_count": 29
+    },
+    {
+      "event_type": "Flood",
+      "verification_status": "Pending",
+      "report_count": 18
+    },
+    {
+      "event_type": "Flood",
+      "verification_status": "Rejected",
+      "report_count": 16
+    },
+    {
+      "event_type": "Flood",
+      "verification_status": "Verified",
+      "report_count": 2
+    },
+    {
+      "event_type": "Heatwave",
+      "verification_status": "Pending",
+      "report_count": 32
+    },
+    {
+      "event_type": "Heatwave",
+      "verification_status": "Needs Review",
+      "report_count": 20
+    },
+    {
+      "event_type": "Heatwave",
+      "verification_status": "Verified",
+      "report_count": 3
+    },
+    {
+      "event_type": "Heavy Rainfall",
+      "verification_status": "Pending",
+      "report_count": 80
+    },
+    {
+      "event_type": "Heavy Rainfall",
+      "verification_status": "Needs Review",
+      "report_count": 54
+    },
+    {
+      "event_type": "Heavy Rainfall",
+      "verification_status": "Verified",
+      "report_count": 31
+    },
+    {
+      "event_type": "Storm",
+      "verification_status": "Pending",
+      "report_count": 28
+    },
+    {
+      "event_type": "Storm",
+      "verification_status": "Needs Review",
+      "report_count": 21
+    },
+    {
+      "event_type": "Storm",
+      "verification_status": "Verified",
+      "report_count": 6
+    }
+  ],
+  "bengaluru_7day_rolling_recent": [
+    {
+      "observation_time": "2025-12-31",
+      "rainfall": 0.5,
+      "rolling_7_day_avg_mm": 0.07
+    },
+    {
+      "observation_time": "2025-12-30",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.0
+    },
+    {
+      "observation_time": "2025-12-29",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.0
+    },
+    {
+      "observation_time": "2025-12-28",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.0
+    },
+    {
+      "observation_time": "2025-12-27",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.0
+    },
+    {
+      "observation_time": "2025-12-26",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.0
+    },
+    {
+      "observation_time": "2025-12-25",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.0
+    },
+    {
+      "observation_time": "2025-12-24",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.0
+    },
+    {
+      "observation_time": "2025-12-23",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.0
+    },
+    {
+      "observation_time": "2025-12-22",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.01
+    },
+    {
+      "observation_time": "2025-12-21",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.01
+    },
+    {
+      "observation_time": "2025-12-20",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.01
+    },
+    {
+      "observation_time": "2025-12-19",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.01
+    },
+    {
+      "observation_time": "2025-12-18",
+      "rainfall": 0.0,
+      "rolling_7_day_avg_mm": 0.01
+    }
+  ],
+  "karnataka_district_spotlight": [
+    {
+      "city": "Mangaluru",
+      "district": "Dakshina Kannada",
+      "total_rainfall_mm": 7962.5,
+      "anomaly_days": 22,
+      "submitted_reports": 57
+    },
+    {
+      "city": "Mysuru",
+      "district": "Mysuru",
+      "total_rainfall_mm": 2393.5,
+      "anomaly_days": 20,
+      "submitted_reports": 29
+    },
+    {
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "total_rainfall_mm": 2115.7,
+      "anomaly_days": 15,
+      "submitted_reports": 22
+    }
+  ],
+  "duplicate_report_clusters": [
+    {
+      "city": "Mangaluru",
+      "report_date": "2025-10-21",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Lucknow",
+      "report_date": "2025-08-04",
+      "event_type": "Flood",
+      "total_reports": 2,
+      "flagged_duplicates": 0
+    },
+    {
+      "city": "Mangaluru",
+      "report_date": "2025-07-26",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Mangaluru",
+      "report_date": "2025-06-21",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Mangaluru",
+      "report_date": "2025-05-23",
+      "event_type": "Flood",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Bengaluru",
+      "report_date": "2025-03-22",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Mumbai",
+      "report_date": "2024-09-05",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Hyderabad",
+      "report_date": "2024-08-31",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Delhi",
+      "report_date": "2024-08-09",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Mangaluru",
+      "report_date": "2024-08-06",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Mumbai",
+      "report_date": "2024-07-12",
+      "event_type": "Flood",
+      "total_reports": 2,
+      "flagged_duplicates": 0
+    },
+    {
+      "city": "Mangaluru",
+      "report_date": "2024-06-23",
+      "event_type": "Flood",
+      "total_reports": 2,
+      "flagged_duplicates": 0
+    },
+    {
+      "city": "Hyderabad",
+      "report_date": "2024-06-06",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Hyderabad",
+      "report_date": "2024-06-05",
+      "event_type": "Heavy Rainfall",
+      "total_reports": 2,
+      "flagged_duplicates": 1
+    },
+    {
+      "city": "Kolkata",
+      "report_date": "2024-05-27",
+      "event_type": "Flood",
+      "total_reports": 2,
+      "flagged_duplicates": 0
+    }
+  ],
+  "source_verification_breakdown": [
+    {
+      "source_name": "Citizen Mobile App (Demo)",
+      "reliability_tier": "low",
+      "total_reports": 205,
+      "verified_cnt": 0,
+      "needs_review_cnt": 31,
+      "pending_cnt": 158,
+      "rejected_cnt": 16
+    },
+    {
+      "source_name": "District Web Portal (Demo)",
+      "reliability_tier": "medium",
+      "total_reports": 86,
+      "verified_cnt": 0,
+      "needs_review_cnt": 86,
+      "pending_cnt": 0,
+      "rejected_cnt": 0
+    },
+    {
+      "source_name": "Public Advisory Feed (Demo)",
+      "reliability_tier": "high",
+      "total_reports": 49,
+      "verified_cnt": 42,
+      "needs_review_cnt": 7,
+      "pending_cnt": 0,
+      "rejected_cnt": 0
+    }
+  ],
+  "anomaly_flags_breakdown": [
+    {
+      "anomaly_type": "extreme_heat_spike",
+      "severity": "medium",
+      "review_status": "Pending Review",
+      "flag_count": 854
+    },
+    {
+      "anomaly_type": "extreme_heat_spike",
+      "severity": "high",
+      "review_status": "Pending Review",
+      "flag_count": 435
+    },
+    {
+      "anomaly_type": "statistical_rainfall_spike",
+      "severity": "medium",
+      "review_status": "Pending Review",
+      "flag_count": 295
+    },
+    {
+      "anomaly_type": "statistical_rainfall_spike",
+      "severity": "high",
+      "review_status": "Pending Review",
+      "flag_count": 231
+    },
+    {
+      "anomaly_type": "heavy_rainfall_threshold",
+      "severity": "high",
+      "review_status": "Pending Review",
+      "flag_count": 2
+    },
+    {
+      "anomaly_type": "data_quality:humidity_out_of_range",
+      "severity": "high",
+      "review_status": "Quarantined",
+      "flag_count": 1
+    },
+    {
+      "anomaly_type": "data_quality:invalid_timestamp",
+      "severity": "high",
+      "review_status": "Quarantined",
+      "flag_count": 1
+    },
+    {
+      "anomaly_type": "data_quality:negative_rainfall",
+      "severity": "high",
+      "review_status": "Quarantined",
+      "flag_count": 1
+    },
+    {
+      "anomaly_type": "high_wind_gust",
+      "severity": "medium",
+      "review_status": "Pending Review",
+      "flag_count": 1
+    }
+  ]
+}

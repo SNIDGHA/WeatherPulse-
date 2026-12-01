@@ -1,0 +1,7 @@
+source_id,source_name,source_type,reliability_tier,is_synthetic
+1,Open-Meteo Archive API,weather_api,high,False
+2,Historical Indian Climate CSV (2024-2025),historical_dataset,medium,False
+3,Legacy Station Dirty Sample CSV,station_csv,medium,True
+4,Citizen Mobile App (Demo),citizen_report,low,True
+5,District Web Portal (Demo),web_portal,medium,True
+6,Public Advisory Feed (Demo),public_advisory,high,True

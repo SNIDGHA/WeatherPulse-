@@ -1,0 +1,95 @@
+// WeatherPulse Power BI DAX Measures
+// Connect Power BI Desktop to the CSVs in powerbi/data/ (or directly to PostgreSQL).
+
+// =========================
+// Observation & Weather KPIs
+// =========================
+Total Observations = COUNTROWS(fact_weather_observations)
+
+Locations Covered = DISTINCTCOUNT(dim_locations[location_id])
+
+Total Rainfall (mm) = SUM(fact_weather_observations[rainfall])
+
+Average Rainfall (mm) = AVERAGE(fact_weather_observations[rainfall])
+
+Peak Daily Rainfall (mm) = MAX(fact_weather_observations[rainfall])
+
+Average Temperature (°C) = AVERAGE(fact_weather_observations[temperature])
+
+Max Temperature (°C) = MAX(fact_weather_observations[temp_max])
+
+Average Humidity (%) = AVERAGE(fact_weather_observations[humidity])
+
+Average Wind Speed (km/h) = AVERAGE(fact_weather_observations[wind_speed])
+
+Anomalies Flagged =
+CALCULATE(
+    COUNTROWS(fact_event_flags),
+    fact_event_flags[review_status] <> "Quarantined"
+)
+
+Statistical Z-Score Spikes =
+CALCULATE(
+    COUNTROWS(fact_event_flags),
+    fact_event_flags[anomaly_type] = "statistical_rainfall_spike"
+)
+
+// =========================
+// Time Intelligence (7d / 30d)
+// =========================
+Rainfall Last 7 Days (mm) =
+VAR MaxDate = MAX(dim_date[date])
+RETURN
+CALCULATE(
+    [Total Rainfall (mm)],
+    DATESINPERIOD(dim_date[date], MaxDate, -7, DAY)
+)
+
+Rainfall Last 30 Days (mm) =
+VAR MaxDate = MAX(dim_date[date])
+RETURN
+CALCULATE(
+    [Total Rainfall (mm)],
+    DATESINPERIOD(dim_date[date], MaxDate, -30, DAY)
+)
+
+// =========================
+// Report Verification & Data Quality KPIs
+// =========================
+Total Reports = COUNTROWS(fact_weather_reports)
+
+Verified Reports =
+CALCULATE(
+    [Total Reports],
+    fact_weather_reports[verification_status] = "Verified"
+)
+
+Pending Reports =
+CALCULATE(
+    [Total Reports],
+    fact_weather_reports[verification_status] = "Pending"
+)
+
+Needs Review Reports =
+CALCULATE(
+    [Total Reports],
+    fact_weather_reports[verification_status] = "Needs Review"
+)
+
+Rejected Reports =
+CALCULATE(
+    [Total Reports],
+    fact_weather_reports[verification_status] = "Rejected"
+)
+
+Potential Duplicate Reports =
+CALCULATE(
+    [Total Reports],
+    fact_weather_reports[is_potential_duplicate] = TRUE()
+)
+
+Verification Rate =
+DIVIDE([Verified Reports], [Total Reports], 0)
+
+Duplicate Rate =
+DIVIDE([Potential Duplicate Reports], [Total Reports], 0)
